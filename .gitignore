@@ -14,6 +14,7 @@ lerna-debug.log*
 
 # OS
 .DS_Store
+Thumbs.db
 
 # Tests
 /coverage
@@ -37,6 +38,7 @@ lerna-debug.log*
 
 # dotenv environment variable files
 .env
+.env.*
 .env.development.local
 .env.test.local
 .env.production.local
@@ -63,3 +65,16 @@ Data_Dictionary_EDL_Admin.md
 EDL_Admin_API.postman_collection.json
 Modules_Report_EDL_Admin.md
 make_postman.cjs
+update_report.cjs
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Local uploads
+/uploads
+
+# AI coding agent skills & configs
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
