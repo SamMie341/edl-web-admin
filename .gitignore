@@ -62,3 +62,8 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 Data_Dictionary_EDL_Admin.md
 EDL_Admin_API.postman_collection.json
 Modules_Report_EDL_Admin.md
+make_postman.cjs
+
+# Prisma schema & seed
+prisma/schema.prisma
+prisma/seed.ts
