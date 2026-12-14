@@ -32,6 +32,7 @@ import { ProcurementsModule } from './modules/procurements/procurements.module.j
 import { PositionsModule } from './modules/positions/positions.module.js';
 import { JobPostingsModule } from './modules/job-postings/job-postings.module.js';
 import { CarouselsModule } from './modules/carousels/carousels.module.js';
+import { CommentsModule } from './modules/comments/comments.module.js';
 import { APP_GUARD } from '@nestjs/core';
 
 @Module({
@@ -79,6 +80,7 @@ import { APP_GUARD } from '@nestjs/core';
     PositionsModule,
     JobPostingsModule,
     CarouselsModule,
+    CommentsModule,
   ],
   controllers: [],
   providers: [

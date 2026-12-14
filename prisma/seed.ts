@@ -39,6 +39,7 @@ async function main() {
     // 2. Seed Master Permissions ສຳລັບທຸກໆໂມດູນໃນລະບົບ (21 ໂມດູນ)
     const modules = [
         'CAROUSELS',
+        'COMMENTS',
         'DEPARTMENTS',
         'BRANCHES',
         'SERVICE_CENTERS',
@@ -142,6 +143,7 @@ async function main() {
     // - ບໍ່ມີສິດເຂົ້າເຖິງ: USERS ແລະ ROLES
     const editorContentModules = [
         'CAROUSELS',
+        'COMMENTS',
         'NEWS',
         'NEWS_CATEGORIES',
         'NEWS_TAGS',

@@ -586,6 +586,18 @@ model Carousel {
   @@map("carousels")
 }
 
+model Comment {
+  id        Int      @id @default(autoincrement())
+  name      String
+  sirname   String
+  telephone String
+  comment   String
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz
+
+  @@map("comments")
+}
+
 // ==========================================
 // ENUMS (According to Data Dictionary)
 // ==========================================
